@@ -1,0 +1,68 @@
+/* TecShop - folha de estilos */
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+/* Seletores de tags */
+body {
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #222222;
+  background-color: #f4f4f4;
+  background-image: url("imagens/fundo.png");
+  background-repeat: repeat;
+  background-position: left top;
+  background-attachment: fixed;
+}
+/* Seletor agrupado */
+h1, h2, h3 { font-weight: bold; color: #1e5aa8; }
+h1 {
+  font-size: 2rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: white;
+  background-image: linear-gradient(to right, #1e5aa8, #0b2e59);
+}
+h2 { font-size: 1.5rem; text-align: left; }
+p { text-align: justify; }
+pre { background-color: white; font-size: 14px; }
+
+/* IDs */
+#topo { line-height: 2; }
+#ranking { text-transform: uppercase; }
+
+/* Classes */
+.menu, .centro, .rodape { text-align: center; }
+.menu { font-weight: bold; }
+.rodape { font-style: italic; font-size: 14px; }
+.direita, td.direita { text-align: right; }
+.esquerda, td.esquerda { text-align: left; }
+.preco { font-weight: bold; color: green; }
+.promocao { color: red; font-weight: bold; text-transform: uppercase; }
+.caracteristica { font-style: italic; }
+
+/* Imagens */
+.banner { width: 80%; height: auto; }
+.destaque-img { width: 25%; height: auto; }
+.produto { width: 250px; height: auto; }
+.miniatura { width: 60px; height: auto; }
+
+/* Listas */
+.quadrado { list-style-type: square; }
+.marcadores { list-style-image: url("imagens/marcador.png"); }
+
+/* Links */
+a:link { color: #1e5aa8; text-decoration: none; }
+a:visited { color: purple; }
+a:focus { background-color: yellow; color: black; }
+a:hover { text-decoration: underline; }
+a:active { color: red; }
+
+/* Tabelas */
+table { width: 90%; border-collapse: collapse; }
+th, td { border: 1px solid gray; text-align: center; vertical-align: middle; }
+th { background-color: #1e5aa8; color: white; }
+tr:nth-child(odd) { background-color: white; }
+tr:nth-child(even) { background-color: #dce8f7; }
+td.melhor { background-color: rgb(255, 240, 150); color: black; font-weight: bold; }
+table.separada { width: 50%; border-collapse: separate; border-spacing: 6px; }
