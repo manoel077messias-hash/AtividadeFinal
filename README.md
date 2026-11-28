@@ -25,4 +25,4 @@ Situações em que auxiliou:
 ## Referências
 - Imagens: criadas com código gerado por IA.
 - Fontes: Google Fonts (https://fonts.google.com/)
-- Consulta sugerida: MDN Web Docs (https://developer.mozilla.org/pt-BR/) e W3Schools (https://www.w3schools.com/)
+- Consulta sugerida: MDN Web Docs (https://developer.mozilla.org/pt-BR/) e W3Schools (https://www.w3schools.com/).
